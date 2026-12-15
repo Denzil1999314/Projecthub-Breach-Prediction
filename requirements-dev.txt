@@ -1,0 +1,7 @@
+# Everything needed to run the notebook and tests locally (includes the app packages).
+-r requirements.txt
+matplotlib==3.11.2
+jupyter
+nbconvert
+ipykernel
+pytest

@@ -1,0 +1,21 @@
+step,rule,rows_affected,action
+0,Rows read from raw export,6597,-
+1,Trim leading/trailing whitespace,212,trimmed
+2,Normalise ticket key to PROJECT-000000,573,reformatted
+3,Exact duplicate rows (re-exported),96,removed
+3,Conflicting rows sharing a ticket key,2,kept latest Last Updated
+4,Parse DD/MM/YYYY dates for DAT tracker,1205,parsed
+5,Standardise type labels to blueprint enum,525,relabelled
+5,Standardise status labels to blueprint enum,1371,relabelled
+5,Standardise priority labels to blueprint enum,1543,relabelled
+5,Standardise category casing,406,relabelled
+5,Missing category,264,set to 'Unknown'
+5,Missing type,144,set to 'Unknown'
+6,Invalid record: resolved before created,30,rejected to rejected_rows.csv
+7,Blank assignee (genuinely unassigned at export),941,kept; flagged is_unassigned
+7,Blank title,54,kept (title not required for model)
+7,Missing description,125,kept as empty text
+8,Cancelled tickets (no resolution outcome),205,kept for workload counts; excluded from model
+8,Open tickets already past target at export,5,labelled breached=1 (outcome known)
+8,Open tickets still inside target (right-censored),0,outcome unknown; excluded from model
+9,Rows in clean table,6470,-

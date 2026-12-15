@@ -1,0 +1,8 @@
+# Runtime packages for the Streamlit app (Streamlit Community Cloud installs this file).
+# Versions are the ones the project was built and tested with.
+streamlit==1.68.0
+pandas==3.0.5
+numpy==2.5.3
+scikit-learn==1.9.1
+joblib==1.6.0
+altair==6.4.0

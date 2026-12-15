@@ -1,0 +1,139 @@
+{
+  "selected_model": "Logistic regression",
+  "cv": {
+    "Logistic regression": {
+      "cv_auc_mean": 0.7849359419269726,
+      "cv_auc_std": 0.011891916476377034,
+      "folds": [
+        0.767,
+        0.7762,
+        0.7993,
+        0.7872,
+        0.7949
+      ]
+    },
+    "Random forest": {
+      "cv_auc_mean": 0.7654130359520804,
+      "cv_auc_std": 0.016331573323980157,
+      "folds": [
+        0.7475,
+        0.7532,
+        0.7944,
+        0.7692,
+        0.7627
+      ]
+    },
+    "Gradient boosting": {
+      "cv_auc_mean": 0.7558081453132169,
+      "cv_auc_std": 0.022357798049194886,
+      "folds": [
+        0.7206,
+        0.7392,
+        0.771,
+        0.7805,
+        0.7678
+      ]
+    }
+  },
+  "test": {
+    "Prior (always base rate)": {
+      "roc_auc": 0.5,
+      "pr_auc": 0.2819484240687679,
+      "brier": 0.20296682218149661,
+      "threshold": 0.0,
+      "f1": 0.43987483236477426,
+      "precision": 0.2819484240687679,
+      "recall": 1.0,
+      "accuracy": 0.2819484240687679,
+      "balanced_accuracy": 0.5,
+      "tp": 492,
+      "fp": 1253,
+      "fn": 0,
+      "tn": 0
+    },
+    "Rule: priority x category": {
+      "roc_auc": 0.6643032332158916,
+      "pr_auc": 0.4186252043899421,
+      "brier": 0.18902355449616726,
+      "threshold": 0.25499999999999995,
+      "f1": 0.48043818466353677,
+      "precision": 0.3905852417302799,
+      "recall": 0.6239837398373984,
+      "accuracy": 0.619484240687679,
+      "balanced_accuracy": 0.6208506089450361,
+      "tp": 307,
+      "fp": 479,
+      "fn": 185,
+      "tn": 774
+    },
+    "Logistic regression": {
+      "roc_auc": 0.765926005229725,
+      "pr_auc": 0.5748220252266969,
+      "brier": 0.16550871241407908,
+      "threshold": 0.295,
+      "f1": 0.5448275862068965,
+      "precision": 0.47305389221556887,
+      "recall": 0.6422764227642277,
+      "accuracy": 0.6974212034383954,
+      "balanced_accuracy": 0.6806753223158728,
+      "tp": 316,
+      "fp": 352,
+      "fn": 176,
+      "tn": 901
+    },
+    "Random forest": {
+      "roc_auc": 0.7414870976323491,
+      "pr_auc": 0.5338679357134706,
+      "brier": 0.19270174697605527,
+      "threshold": 0.5199999999999999,
+      "f1": 0.5271028037383177,
+      "precision": 0.48788927335640137,
+      "recall": 0.573170731707317,
+      "accuracy": 0.710028653295129,
+      "balanced_accuracy": 0.6684688455025013,
+      "tp": 282,
+      "fp": 296,
+      "fn": 210,
+      "tn": 957
+    },
+    "Gradient boosting": {
+      "roc_auc": 0.7493122197782234,
+      "pr_auc": 0.5434087706344533,
+      "brier": 0.1977006283034753,
+      "threshold": 0.58,
+      "f1": 0.5137254901960784,
+      "precision": 0.4962121212121212,
+      "recall": 0.532520325203252,
+      "accuracy": 0.7157593123209169,
+      "balanced_accuracy": 0.660114911204978,
+      "tp": 262,
+      "fp": 266,
+      "fn": 230,
+      "tn": 987
+    }
+  },
+  "test_auc_95ci": [
+    0.7411658502448667,
+    0.7879770809512631
+  ],
+  "acceptance": {
+    "ROC-AUC >= 0.7": true,
+    "AUC lift over rule baseline >= 0.03": true,
+    "F1 >= 0.5": true,
+    "F1 beats always-predict-breach": true,
+    "Brier beats base-rate prior": true
+  },
+  "accepted": true,
+  "n_train": 4520,
+  "n_test": 1745,
+  "train_breach_rate": 0.2592920353982301,
+  "test_breach_rate": 0.2819484240687679,
+  "train_window": [
+    "2024-01-01",
+    "2025-06-30"
+  ],
+  "test_window": [
+    "2025-07-01",
+    "2025-12-31"
+  ]
+}
