@@ -6,7 +6,7 @@
 This is a controlled data project (data preparation → analysis → baseline predictive model)  the ProjectHub AI blueprint.
 
 
-| | |
+
 |---|---|
 | Input | A ticket's details at creation (type, priority, category, project, assignee workload, time created…) |
 | Output | Breach risk %, plus a flag-for-review decision |
