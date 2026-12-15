@@ -3,10 +3,9 @@
 **🔗 Live app:** [Open the Streamlit app](https://projectapp-breach-prediction-gnuixmvobzks2odteit2dg.streamlit.app/)
 
 **When a support ticket is created, predict whether it will miss its resolution deadline**, so a manager can act early.
-This is a controlled data project (data preparation → analysis → baseline predictive model)  the ProjectHub AI blueprint.
+This is a controlled data project (data preparation → analysis → baseline predictive model) for Phase 5 of the ProjectHub AI blueprint.
 
-
-
+| | |
 |---|---|
 | Input | A ticket's details at creation (type, priority, category, project, assignee workload, time created…) |
 | Output | Breach risk %, plus a flag-for-review decision |
